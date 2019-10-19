@@ -1,2 +1,1 @@
-Welcome to the PythonAndAlgorithms wiki!
 本项目主要内容是python基础代码
